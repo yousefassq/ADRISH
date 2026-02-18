@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For ADRISH ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: #fff5f7;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+.heart {
+    position: relative;
+    width: 200px;
+    height: 180px;
+    background: red;
+    transform: rotate(-45deg);
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+}
+
+.heart:before,
+.heart:after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 180px;
+    background: red;
+    border-radius: 50%;
+}
+
+.heart:before {
+    top: -100px;
+    left: 0;
+}
+
+.heart:after {
+    left: 100px;
+    top: 0;
+}
+
+.heart-text {
+    position: absolute;
+    top: 60px;
+    left: 50px;
+    transform: rotate(45deg);
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+@keyframes pulse {
+    0% { transform: rotate(-45deg) scale(1); }
+    50% { transform: rotate(-45deg) scale(1.08); }
+    100% { transform: rotate(-45deg) scale(1); }
+}
+
+.message-box {
+    display: none;
+    max-width: 90%;
+    height: 80vh;
+    overflow-y: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+h2 {
+    color: red;
+}
+</style>
+</head>
+
+<body>
+
+<div class="heart" onclick="openMessage()">
+    <div class="heart-text">ADRISH</div>
+</div>
+
+<div class="message-box" id="message">
+    <h2>Hey ❤️</h2>
+    <p>
+    okay so listen…  
+    I’m not writing this in some poetic dramatic way,  
+    I’m just talking to you like I normally would.
+    </p>
+
+    <p>
+    First of all… you really don’t understand how important you are to me.  
+    Like I don’t think you actually realize it.
+    </p>
+
+    <p>
+    I don’t just like you.  
+    I don’t just care about you.  
+    You’re literally my person.
+    </p>
+
+    <p>
+    The way I think about you during the day for no reason.  
+    The way something small happens and I immediately think “I need to tell her this.”  
+    The way my mood changes depending on how you are.
+    </p>
+
+    <p>
+    You became part of my routine without even trying.  
+    And that’s scary in a good way.
+    </p>
+
+    <p>
+    I’m not with you just for fun.  
+    I’m not here temporarily.  
+    I’m not planning to disappear when things get hard.
+    </p>
+
+    <p>
+    No matter what happens between us,  
+    no matter how many misunderstandings,  
+    no matter how many mood swings,  
+    I’m not leaving.
+    </p>
+
+    <p>
+    You’re my girlfriend.  
+    My favorite notification.  
+    My comfort place.  
+    My safe person.
+    </p>
+
+    <p>
+    And I swear I’m not the type to give up easily.  
+    Especially not on you.
+    </p>
+
+    <p>
+    We’re about to enter Ramadan…  
+    and honestly?  
+    I’m happy you’re with me during this time.
+    </p>
+
+    <p>
+    I’ll pray for you.  
+    I’ll wish the best for you.  
+    I’ll ask that everything you want in life comes to you.
+    </p>
+
+    <p>
+    I don’t want something childish.  
+    I don’t want something temporary.  
+    I want something real.  
+    Something respectful.  
+    Something that lasts.
+    </p>
+
+    <p>
+    You’re not just someone I talk to.  
+    You’re someone I see a future with.
+    </p>
+
+    <p>
+    And no matter what happens,  
+    I won’t let you feel alone.
+    </p>
+
+    <p>
+    You’re mine…  
+    and I’m yours.  
+    And I’m not going anywhere ❤️
+    </p>
+</div>
+
+<script>
+function openMessage() {
+    document.querySelector(".heart").style.display = "none";
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
